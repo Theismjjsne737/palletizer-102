@@ -3,7 +3,7 @@
   "module_id": "boldcrimsonmech:palletizer-102",
   "models": [ { "api": "rdk:service:generic", "model": "boldcrimsonmech:palletizer-102:palletizer", "markdown_link": "boldcrimsonmech_palletizer-102_palletizer.md" } ],
   "visibility": "private",
-  "url": "",
+  "url": "https://github.com/Theismjjsne737/palletizer-102",
   "description": "A palletizing service that picks boxes with an arm and packs them onto a pallet.",
   "markdown_link": "README.md",
   "entrypoint": "dist/main",
